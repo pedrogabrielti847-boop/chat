@@ -1,0 +1,889 @@
+
+/* ==========================================================
+   ESTILIZAÇÃO GLOBAL // C.S.G.E.F. ARCHIVES (2005)
+   ========================================================== */
+body, .site-frame, .panel {
+    background-color: #000000 !important;
+    color: #00ff66 !important;
+    font-family: monospace;
+    margin: 0;
+    padding: 0;
+}
+
+.site-frame {
+    border: 1px solid #00ff66;
+    box-shadow: 0 0 30px rgba(0, 255, 102, 0.4);
+    border-radius: 6px;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 22px;
+    box-sizing: border-box;
+    background: linear-gradient(180deg, #020804 0%, #000000 100%);
+}
+
+header {
+    margin-bottom: 22px;
+    border-bottom: 1px dashed #1a4422;
+    padding-bottom: 10px;
+}
+
+/* ==========================================================
+   LOGO E CABEÇALHO // GLITCH, BRILHO E INTERATIVIDADE
+   ========================================================== */
+.logo-cat {
+    text-align: center;
+    font-size: 34px;
+    font-weight: bold;
+    color: #00ff66;
+    margin-bottom: 5px;
+    letter-spacing: 6px;
+    text-shadow: 0 0 12px rgba(0, 255, 102, 0.9);
+    display: inline-block;
+    width: 100%;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.logo-cat:hover {
+    animation: balancoGlitch 0.35s infinite alternate;
+    text-shadow: 0 0 18px #00ff66, 0 0 28px #ffffff;
+}
+
+.logo-cat:active {
+    transform: scale(0.94);
+}
+
+.logo-area {
+    text-align: center;
+    font-size: 16px;
+    letter-spacing: 3px;
+    transition: transform 0.3s ease, text-shadow 0.3s ease;
+    display: inline-block;
+    width: 100%;
+}
+
+.logo-area:hover {
+    transform: scale(1.02);
+    text-shadow: 0 0 12px #00ff66, 0 0 20px #ffffff;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 10px;
+    color: #008833;
+    margin-top: 4px;
+    margin-bottom: 15px;
+}
+
+/* ==========================================================
+   BARRA DE PESQUISA // TERMINAL INPUT
+   ========================================================== */
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 22px;
+}
+
+.search-box {
+    display: flex;
+    width: 82%;
+    border: 1px solid #00ff66;
+    background: #020804;
+    box-shadow: inset 0 0 6px rgba(0, 255, 102, 0.25);
+    transition: box-shadow 0.3s ease;
+}
+
+.search-box:hover {
+    box-shadow: 0 0 16px rgba(0, 255, 102, 0.6), inset 0 0 10px rgba(0, 255, 102, 0.3);
+}
+
+.search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #00ff66;
+    padding: 9px 14px;
+    font-family: monospace;
+    font-size: 12px;
+    outline: none;
+}
+
+.search-box button {
+    background: #003311;
+    border: none;
+    color: #00ff66;
+    padding: 0 16px;
+    cursor: pointer;
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 11px;
+    transition: all 0.2s ease;
+}
+
+.search-box button:hover {
+    background: #00ff66;
+    color: #000000;
+    box-shadow: 0 0 12px #00ff66;
+    transform: translateY(-1px);
+}
+
+.search-box button:active {
+    transform: scale(0.92);
+}
+
+/* ==========================================================
+   NAVEGAÇÃO // MENU PRINCIPAL
+   ========================================================== */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 22px;
+    border-top: 1px solid #1a4422;
+    border-bottom: 1px solid #1a4422;
+    padding: 9px 0;
+    background-color: #030805;
+}
+
+nav a {
+    color: #00ff66;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 4px 8px;
+    display: inline-block;
+    transition: transform 0.15s ease, color 0.15s ease, background 0.15s ease, text-shadow 0.15s ease;
+}
+
+nav a:hover, nav a.active {
+    color: #ffffff;
+    background: #003311;
+    border-bottom: 2px solid #00ff66;
+    transform: rotate(-2deg) scale(1.08);
+    text-shadow: 0 0 8px #00ff66, 0 0 14px #ffffff;
+    animation: balancoLeve 0.2s infinite alternate;
+}
+
+nav a:active {
+    transform: scale(0.95);
+}
+
+/* ==========================================================
+   PAINÉIS E CONTEÚDO // WIKI, CRIATURAS E DIMENSÕES
+   ========================================================== */
+.panel {
+    background-color: #050a07;
+    border: 1px solid #1a4422;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 4px;
+    transition: border-color 0.3s ease;
+}
+
+.panel:hover {
+    border-color: #00ff66;
+}
+
+h2 {
+    font-size: 14px;
+    color: #00ff66;
+    border-bottom: 1px dashed #006622;
+    padding-bottom: 6px;
+    margin-top: 0;
+    text-shadow: 0 0 6px rgba(0, 255, 102, 0.45);
+    display: inline-block;
+    transition: transform 0.2s, text-shadow 0.2s, color 0.2s;
+}
+
+h2:hover {
+    animation: balancoLeve 0.25s infinite alternate;
+    color: #ffffff;
+    text-shadow: 0 0 10px #00ff66, 0 0 16px #ffffff;
+}
+
+h2:active {
+    transform: scale(0.97);
+}
+
+/* TÍTULOS DE CRIATURAS, DIMENSÕES E REGISTROS COM GLITCH AO ENCOSTAR */
+.wiki-title, .media-title, .log-date {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 13px;
+    display: inline-block;
+    cursor: default;
+    transition: transform 0.2s ease, text-shadow 0.2s ease, color 0.2s ease;
+}
+
+.wiki-title:hover, .media-title:hover, .log-date:hover {
+    animation: balancoGlitch 0.3s infinite alternate;
+    color: #00ff66;
+    text-shadow: 0 0 12px #00ff66, 0 0 20px #ffffff;
+}
+
+.wiki-title:active, .media-title:active, .log-date:active {
+    transform: scale(0.96) skewX(-3deg);
+}
+
+.wiki-entry, .media-box, .log-entry {
+    border-left: 3px solid #00ff66;
+    margin-bottom: 16px;
+    background-color: #020804;
+    padding: 14px;
+    border-right: 1px dashed #1a4422;
+    border-top: 1px dashed #1a4422;
+    border-bottom: 1px dashed #1a4422;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.wiki-entry:hover, .media-box:hover, .log-entry:hover {
+    background-color: #041208;
+    border-color: #00ff66;
+    box-shadow: 0 0 14px rgba(0, 255, 102, 0.3);
+}
+
+.meta-info {
+    font-size: 10px;
+    color: #008833;
+    margin-bottom: 6px;
+}
+
+.cyber-accent {
+    color: #ffffff;
+    font-weight: bold;
+    display: inline-block;
+    transition: transform 0.2s, text-shadow 0.2s;
+}
+
+.cyber-accent:hover {
+    animation: balancoLeve 0.3s infinite alternate;
+    color: #00ff66;
+    text-shadow: 0 0 8px #00ff66;
+}
+
+.btn-action {
+    display: inline-block;
+    background: #002209;
+    color: #00ff66;
+    border: 1px solid #00ff66;
+    padding: 6px 12px;
+    font-family: monospace;
+    text-decoration: none;
+    font-size: 11px;
+    margin-top: 12px;
+    border-radius: 2px;
+    transition: all 0.2s ease;
+}
+
+.btn-action:hover {
+    background: #00ff66;
+    color: #000000;
+    transform: scale(1.05) translateX(3px);
+    box-shadow: 0 0 12px #00ff66, 0 0 18px #ffffff;
+    animation: balancoLeve 0.2s infinite alternate;
+}
+
+.btn-action:active {
+    transform: scale(0.94);
+}
+
+/* ==========================================================
+   RODAPÉ // GATINHO COM BALÃO DE PENSAMENTO DE VISITAS
+   ========================================================== */
+footer {
+    margin-top: 25px;
+    border-top: 1px solid #1a4422;
+    padding-top: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 10px;
+    color: #007733;
+}
+
+.cat-counter-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.cat-mascot {
+    font-size: 20px;
+    font-weight: bold;
+    color: #00ff66;
+    animation: balancoLeve 1.8s infinite alternate;
+    text-shadow: 0 0 8px #00ff66;
+    cursor: default;
+    transition: transform 0.2s ease, text-shadow 0.2s ease;
+}
+
+.cat-mascot:hover {
+    animation: balancoGlitch 0.3s infinite alternate;
+    text-shadow: 0 0 15px #00ff66, 0 0 25px #ffffff;
+}
+
+.thought-bubble {
+    background-color: #020804;
+    border: 1px dashed #00ff66;
+    padding: 5px 12px;
+    border-radius: 14px;
+    font-size: 11px;
+    color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 255, 102, 0.25);
+    position: relative;
+    letter-spacing: 1px;
+}
+
+/* Bolinhas conectando o balão ao gatinho */
+.thought-bubble::before {
+    content: "o";
+    position: absolute;
+    left: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 8px;
+    color: #00ff66;
+}
+
+/* ==========================================================
+   KEYFRAMES // ANIMAÇÕES DE MOVIMENTO
+   ========================================================== */
+@keyframes balancoLeve {
+    0% { transform: translateY(0px) rotate(0deg); }
+    100% { transform: translateY(-2px) scale(1.02) rotate(-0.5deg); }
+}
+
+@keyframes balancoGlitch {
+    0% { transform: translate(-2px, 1px) rotate(-1deg); }
+    50% { transform: translate(2px, -1px) rotate(1deg); }
+    100% { transform: translate(-1px, -2px) rotate(0.5deg); }
+}
+
+
+/* ==========================================================
+   ESTILIZAÇÃO GLOBAL // C.S.G.E.F. ARCHIVES (2005)
+   ========================================================== */
+body, .site-frame, .panel {
+    background-color: #000000 !important;
+    color: #00ff66 !important;
+    font-family: monospace;
+    margin: 0;
+    padding: 0;
+}
+
+.site-frame {
+    border: 1px solid #00ff66;
+    box-shadow: 0 0 30px rgba(0, 255, 102, 0.4);
+    border-radius: 6px;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 22px;
+    box-sizing: border-box;
+    background: linear-gradient(180deg, #020804 0%, #000000 100%);
+}
+
+header {
+    margin-bottom: 22px;
+    border-bottom: 1px dashed #1a4422;
+    padding-bottom: 10px;
+}
+
+/* ==========================================================
+   LOGO E CABEÇALHO // GLITCH, BRILHO E INTERATIVIDADE
+   ========================================================== */
+.logo-cat {
+    text-align: center;
+    font-size: 34px;
+    font-weight: bold;
+    color: #00ff66;
+    margin-bottom: 5px;
+    letter-spacing: 6px;
+    text-shadow: 0 0 12px rgba(0, 255, 102, 0.9);
+    display: inline-block;
+    width: 100%;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.logo-cat:hover {
+    animation: balancoGlitch 0.35s infinite alternate;
+    text-shadow: 0 0 18px #00ff66, 0 0 28px #ffffff;
+}
+
+.logo-cat:active {
+    transform: scale(0.94);
+}
+
+.logo-area {
+    text-align: center;
+    font-size: 16px;
+    letter-spacing: 3px;
+    transition: transform 0.3s ease, text-shadow 0.3s ease;
+    display: inline-block;
+    width: 100%;
+}
+
+.logo-area:hover {
+    transform: scale(1.02);
+    text-shadow: 0 0 12px #00ff66, 0 0 20px #ffffff;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 10px;
+    color: #008833;
+    margin-top: 4px;
+    margin-bottom: 15px;
+}
+
+/* ==========================================================
+   BARRA DE PESQUISA // TERMINAL INPUT
+   ========================================================== */
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 22px;
+}
+
+.search-box {
+    display: flex;
+    width: 82%;
+    border: 1px solid #00ff66;
+    background: #020804;
+    box-shadow: inset 0 0 6px rgba(0, 255, 102, 0.25);
+    transition: box-shadow 0.3s ease;
+}
+
+.search-box:hover {
+    box-shadow: 0 0 16px rgba(0, 255, 102, 0.6), inset 0 0 10px rgba(0, 255, 102, 0.3);
+}
+
+.search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #00ff66;
+    padding: 9px 14px;
+    font-family: monospace;
+    font-size: 12px;
+    outline: none;
+}
+
+.search-box button {
+    background: #003311;
+    border: none;
+    color: #00ff66;
+    padding: 0 16px;
+    cursor: pointer;
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 11px;
+    transition: all 0.2s ease;
+}
+
+.search-box button:hover {
+    background: #00ff66;
+    color: #000000;
+    box-shadow: 0 0 12px #00ff66;
+    transform: translateY(-1px);
+}
+
+.search-box button:active {
+    transform: scale(0.92);
+}
+
+/* ==========================================================
+   NAVEGAÇÃO // MENU PRINCIPAL
+   ========================================================== */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 22px;
+    border-top: 1px solid #1a4422;
+    border-bottom: 1px solid #1a4422;
+    padding: 9px 0;
+    background-color: #030805;
+}
+
+nav a {
+    color: #00ff66;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 4px 8px;
+    display: inline-block;
+    transition: transform 0.15s ease, color 0.15s ease, background 0.15s ease, text-shadow 0.15s ease;
+}
+
+nav a:hover, nav a.active {
+    color: #ffffff;
+    background: #003311;
+    border-bottom: 2px solid #00ff66;
+    transform: rotate(-2deg) scale(1.08);
+    text-shadow: 0 0 8px #00ff66, 0 0 14px #ffffff;
+    animation: balancoLeve 0.2s infinite alternate;
+}
+
+nav a:active {
+    transform: scale(0.95);
+}
+
+/* ==========================================================
+   PAINÉIS E CONTEÚDO // WIKI, CRIATURAS E DIMENSÕES
+   ========================================================== */
+.panel {
+    background-color: #050a07;
+    border: 1px solid #1a4422;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 4px;
+    transition: border-color 0.3s ease;
+}
+
+.panel:hover {
+    border-color: #00ff66;
+}
+
+h2 {
+    font-size: 14px;
+    color: #00ff66;
+    border-bottom: 1px dashed #006622;
+    padding-bottom: 6px;
+    margin-top: 0;
+    text-shadow: 0 0 6px rgba(0, 255, 102, 0.45);
+    display: inline-block;
+    transition: transform 0.2s, text-shadow 0.2s, color 0.2s;
+}
+
+h2:hover {
+    animation: balancoLeve 0.25s infinite alternate;
+    color: #ffffff;
+    text-shadow: 0 0 10px #00ff66, 0 0 16px #ffffff;
+}
+
+h2:active {
+    transform: scale(0.97);
+}
+
+/* TÍTULOS DE CRIATURAS, DIMENSÕES E REGISTROS COM GLITCH AO ENCOSTAR */
+.wiki-title, .media-title, .log-date {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 13px;
+    display: inline-block;
+    cursor: default;
+    transition: transform 0.2s ease, text-shadow 0.2s ease, color 0.2s ease;
+}
+
+.wiki-title:hover, .media-title:hover, .log-date:hover {
+    animation: balancoGlitch 0.3s infinite alternate;
+    color: #00ff66;
+    text-shadow: 0 0 12px #00ff66, 0 0 20px #ffffff;
+}
+
+.wiki-title:active, .media-title:active, .log-date:active {
+    transform: scale(0.96) skewX(-3deg);
+}
+
+.wiki-entry, .media-box, .log-entry {
+    border-left: 3px solid #00ff66;
+    margin-bottom: 16px;
+    background-color: #020804;
+    padding: 14px;
+    border-right: 1px dashed #1a4422;
+    border-top: 1px dashed #1a4422;
+    border-bottom: 1px dashed #1a4422;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.wiki-entry:hover, .media-box:hover, .log-entry:hover {
+    background-color: #041208;
+    border-color: #00ff66;
+    box-shadow: 0 0 14px rgba(0, 255, 102, 0.3);
+}
+
+.meta-info {
+    font-size: 10px;
+    color: #008833;
+    margin-bottom: 6px;
+}
+
+.cyber-accent {
+    color: #ffffff;
+    font-weight: bold;
+    display: inline-block;
+    transition: transform 0.2s, text-shadow 0.2s;
+}
+
+.cyber-accent:hover {
+    animation: balancoLeve 0.3s infinite alternate;
+    color: #00ff66;
+    text-shadow: 0 0 8px #00ff66;
+}
+
+.btn-action {
+    display: inline-block;
+    background: #002209;
+    color: #00ff66;
+    border: 1px solid #00ff66;
+    padding: 6px 12px;
+    font-family: monospace;
+    text-decoration: none;
+    font-size: 11px;
+    margin-top: 12px;
+    border-radius: 2px;
+    transition: all 0.2s ease;
+}
+
+.btn-action:hover {
+    background: #00ff66;
+    color: #000000;
+    transform: scale(1.05) translateX(3px);
+    box-shadow: 0 0 12px #00ff66, 0 0 18px #ffffff;
+    animation: balancoLeve 0.2s infinite alternate;
+}
+
+.btn-action:active {
+    transform: scale(0.94);
+}
+
+/* ==========================================================
+   RODAPÉ // GATINHO COM BALÃO DE PENSAMENTO DE VISITAS
+   ========================================================== */
+footer {
+    margin-top: 25px;
+    border-top: 1px solid #1a4422;
+    padding-top: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 10px;
+    color: #007733;
+}
+
+.cat-counter-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.cat-mascot {
+    font-size: 20px;
+    font-weight: bold;
+    color: #00ff66;
+    animation: balancoLeve 1.8s infinite alternate;
+    text-shadow: 0 0 8px #00ff66;
+    cursor: default;
+    transition: transform 0.2s ease, text-shadow 0.2s ease;
+}
+
+.cat-mascot:hover {
+    animation: balancoGlitch 0.3s infinite alternate;
+    text-shadow: 0 0 15px #00ff66, 0 0 25px #ffffff;
+}
+
+.thought-bubble {
+    background-color: #020804;
+    border: 1px dashed #00ff66;
+    padding: 5px 12px;
+    border-radius: 14px;
+    font-size: 11px;
+    color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 255, 102, 0.25);
+    position: relative;
+    letter-spacing: 1px;
+}
+
+/* Bolinhas conectando o balão ao gatinho */
+.thought-bubble::before {
+    content: "o";
+    position: absolute;
+    left: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 8px;
+    color: #00ff66;
+}
+
+/* ==========================================================
+   KEYFRAMES // ANIMAÇÕES DE MOVIMENTO
+   ========================================================== */
+@keyframes balancoLeve {
+    0% { transform: translateY(0px) rotate(0deg); }
+    100% { transform: translateY(-2px) scale(1.02) rotate(-0.5deg); }
+}
+
+@keyframes balancoGlitch {
+    0% { transform: translate(-2px, 1px) rotate(-1deg); }
+    50% { transform: translate(2px, -1px) rotate(1deg); }
+    100% { transform: translate(-1px, -2px) rotate(0.5deg); }
+}
+/* ==========================================================
+   MASCOTE LATERAL FIXO // GATINHO OBSERVADOR (2005)
+   ========================================================== */
+.side-cat-widget {
+    position: fixed;
+    left: 20px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    z-index: 9999;
+    pointer-events: none; /* Deixa o mouse passar direto se necessário */
+}
+
+.side-cat-bubble {
+    background-color: #020804;
+    border: 1px solid #00ff66;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 10px;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(0, 255, 102, 0.35);
+    margin-bottom: 8px;
+    pointer-events: auto;
+    font-family: monospace;
+    line-height: 1.4;
+    text-shadow: 0 0 4px rgba(0, 255, 102, 0.5);
+    animation: balancoLeve 2s infinite alternate;
+}
+
+.side-cat-face {
+    font-size: 26px;
+    font-weight: bold;
+    color: #00ff66;
+    text-shadow: 0 0 10px #00ff66;
+    pointer-events: auto;
+    cursor: pointer;
+    transition: transform 0.2s;
+    background: #000000;
+    padding: 4px 8px;
+    border: 1px dashed #00ff66;
+    border-radius: 4px;
+}
+
+.side-cat-face:hover {
+    animation: balancoGlitch 0.3s infinite alternate;
+    color: #ffffff;
+    text-shadow: 0 0 15px #00ff66, 0 0 25px #ffffff;
+}
+.interactive-cat-widget {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    z-index: 9999;
+    font-family: monospace;
+}
+
+.cat-thought-bubble {
+    background-color: #020804;
+    border: 1px dashed #00ff66;
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 11px;
+    color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 255, 102, 0.3);
+    margin-bottom: 8px;
+    max-width: 180px;
+    text-shadow: 0 0 5px #00ff66;
+    animation: balancoLeve 2s infinite alternate;
+    position: relative;
+}
+
+.cat-thought-bubble::before {
+    content: "o";
+    position: absolute;
+    left: 10px;
+    bottom: -6px;
+    font-size: 7px;
+    color: #00ff66;
+}
+
+.cat-svg {
+    cursor: pointer;
+    filter: drop-shadow(0 0 8px rgba(0, 255, 102, 0.6));
+    transition: transform 0.2s ease;
+}
+
+.cat-svg:hover {
+    transform: scale(1.08) rotate(-2deg);
+    filter: drop-shadow(0 0 14px rgba(0, 255, 102, 0.9));
+}
+
+
+.interactive-cat-widget {
+    position: fixed;
+    right: 20px;
+    left: auto;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Alinha o balão e o gato para a direita */
+    z-index: 9999;
+    font-family: monospace;
+}
+
+.cat-thought-bubble::before {
+    content: "o";
+    position: absolute;
+    right: 10px; /* Inverte o rabisco do balão para o lado direito */
+    left: auto;
+    bottom: -6px;
+    font-size: 7px;
+    color: #00ff66;
+}
+.interactive-cat-widget {
+    position: fixed !important;
+    right: 20px !important;
+    left: auto !important;
+    bottom: 20px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important; /* Alinha o balão para o lado direito */
+    z-index: 9999 !important;
+    font-family: monospace;
+}
+
+.cat-thought-bubble {
+    background-color: #020804;
+    border: 1px dashed #00ff66;
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 11px;
+    color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 255, 102, 0.3);
+    margin-bottom: 8px;
+    max-width: 180px;
+    text-shadow: 0 0 5px #00ff66;
+    position: relative;
+    text-align: right;
+}
+
+/* Inverte a bolinha do balão para apontar para o lado direito do gato */
+.cat-thought-bubble::before {
+    content: "o" !important;
+    position: absolute !important;
+    right: 15px !important;
+    left: auto !important;
+    bottom: -6px !important;
+    font-size: 7px;
+    color: #00ff66;
+}
+
+@keyframes pulsoBrilho {
+    0% { transform: scale(1); filter: drop-shadow(0 0 8px rgba(0, 255, 102, 0.6)); }
+    50% { transform: scale(1.12) rotate(3deg); filter: drop-shadow(0 0 18px rgba(255, 255, 255, 0.9)); }
+    100% { transform: scale(1) rotate(0deg); filter: drop-shadow(0 0 8px rgba(0, 255, 102, 0.6)); }
+}
+
+.animar-gato {
+    animation: pulsoBrilho 0.5s ease-in-out;
+}
