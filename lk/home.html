@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            background: transparent;
+            color: #f8fafc;
+            font-family: 'Segoe UI', sans-serif;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        h2 {
+            color: #d4af37;
+            border-bottom: 2px solid rgba(212, 175, 55, 0.3);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        .creator-container {
+            position: relative;
+            width: 280px;
+            height: 310px;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* O Corpo do Robô Divino misturado com Galáxia */
+        .divine-robot {
+            width: 190px;
+            height: 250px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            border: 3px solid #d4af37;
+            border-radius: 40px;
+            position: relative;
+            box-shadow: 0 0 35px rgba(212, 175, 55, 0.4), inset 0 0 25px rgba(91, 158, 225, 0.3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 18px;
+            animation: flutuarDeus 4s ease-in-out infinite;
+        }
+
+        @keyframes flutuarDeus {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-8px) rotate(1deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        /* A Galáxia interna no corpo do Criador */
+        .galaxy-core {
+            position: absolute;
+            top: 72px;
+            width: 130px;
+            height: 120px;
+            background: radial-gradient(circle, #ffdf73 0%, #5b9ee1 40%, #171f30 80%);
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 0 25px #ffdf73;
+            animation: girarGalaxia 10s linear infinite;
+        }
+
+        @keyframes girarGalaxia {
+            0% { transform: rotate(0deg) scale(1); }
+            50% { transform: rotate(180deg) scale(1.05); }
+            100% { transform: rotate(360deg) scale(1); }
+        }
+
+        .galaxy-star {
+            position: absolute;
+            background: #ffffff;
+            border-radius: 50%;
+            box-shadow: 0 0 6px #fff;
+        }
+
+        /* Cabeça do Robô */
+        .robot-head {
+            width: 100px;
+            height: 52px;
+            background: #111827;
+            border: 2px solid #d4af37;
+            border-radius: 18px;
+            position: absolute;
+            top: -30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+        }
+
+        .robot-eye {
+            width: 14px;
+            height: 10px;
+            background: #ffdf73;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #ffdf73;
+            animation: brilhoOlho 2.5s infinite;
+        }
+
+        @keyframes brilhoOlho {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+
+        /* O Planeta Girando no Meio da Galáxia/Criação */
+        .orbiting-system {
+            position: absolute;
+            top: 100px;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            animation: girarPlaneta 4s linear infinite;
+            z-index: 5;
+        }
+
+        @keyframes girarPlaneta {
+            from { transform: rotate(0deg) translateX(32px) rotate(0deg); }
+            to { transform: rotate(360deg) translateX(32px) rotate(-360deg); }
+        }
+
+        .planet {
+            width: 16px;
+            height: 16px;
+            background: linear-gradient(135deg, #f43f5e 0%, #e67e22 100%);
+            border-radius: 50%;
+            box-shadow: 0 0 10px #ffdf73;
+        }
+
+        /* Balão de Fala do Deus-Robô */
+        .creator-speech {
+            background: rgba(212, 175, 55, 0.18);
+            border: 1px solid #d4af37;
+            color: #ffdf73;
+            font-size: 0.88rem;
+            padding: 10px 16px;
+            border-radius: 12px;
+            max-width: 380px;
+            margin: 15px auto;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+            font-weight: 500;
+        }
+
+        .desc-text {
+            color: #94a3b8;
+            line-height: 1.6;
+            font-size: 1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <h2>🌌 O Arquiteto Primordial: A Unidade Ômega</h2>
+    
+    <div class="creator-container">
+        <div class="divine-robot">
+            <div class="robot-head">
+                <div class="robot-eye"></div>
+            </div>
+            <div class="galaxy-core">
+                <div class="galaxy-star" style="top: 20px; left: 30px; width: 4px; height: 4px;"></div>
+                <div class="galaxy-star" style="top: 80px; left: 90px; width: 3px; height: 3px;"></div>
+                <div class="galaxy-star" style="top: 50px; left: 60px; width: 5px; height: 5px;"></div>
+            </div>
+            <div class="orbiting-system">
+                <div class="planet"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="creator-speech" id="divineQuote">
+        "O universo sendo criado com um planeta girando no meio..."
+    </div>
+
+    <p class="desc-text">
+        Metade metal e circuitos absolutos, metade nebulosas e braços galácticos infinitos. Este robô divino é a fundação do seu mundo, o coração pulsante que gerou todas as dimensões onde o Gato caminha e a Luna vigia.
+    </p>
+</body>
+</html>
